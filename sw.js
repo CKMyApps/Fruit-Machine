@@ -2,7 +2,7 @@
 'use strict';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = "ck-fruit-machine-" + SCOPE.pathname + ':';
-const CACHE = CACHE_PREFIX + "v1-debb4990ce57";
+const CACHE = CACHE_PREFIX + "v2-debb4990ce57";
 const SHELL = new URL('index.html', SCOPE).href;
 const STATIC = new Set(["index.html","manifest-v7.json","fruit-style-v9.css","fruit-game-v9.js","fruit-icon-v7-180.png","fruit-icon-v7-192.png","fruit-icon-v7-512.png","fruit-0.svg","fruit-1.svg","rainbow-apple-v6.svg","fruit-3.svg"].map(p => new URL(p, SCOPE).href));
 self.addEventListener('install', event => {
